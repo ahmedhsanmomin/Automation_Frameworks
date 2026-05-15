@@ -1,0 +1,14 @@
+.idea/
+target/
+out/
+*.iml
+logs/
+allure-results/
+allure-report/
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# OS
+.DS_Store
+Thumbs.db
